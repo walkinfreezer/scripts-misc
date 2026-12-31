@@ -1,0 +1,17 @@
+{
+  "max_ratio": 0.8,
+  "asking_to_sold": 0.9,
+  "suspicious_ratio": 0.35,
+  "new_within_hours": 6,
+  "ending_within_minutes": 75,
+  "max_alerts_per_run": 15,
+  "conditions": "1000|1500|2000|2010|2020|2030|2500|3000",
+  "exclude": ["faulty", "broken", "spares", "repair", "not working", "box only", "empty box", "cracked", "damaged", "icloud locked"],
+  "searches": [
+    {"q": "rtx 3070", "category": "27386", "min_price": 80, "exclude": ["ti", "laptop", "fan only", "cooler only", "backplate"]},
+    {"q": "macbook air m1", "category": "111422", "min_price": 150},
+    {"q": "nintendo switch oled", "category": "139971", "min_price": 80, "exclude": ["dock only", "tablet only"]},
+    {"q": "iphone 13 128gb", "category": "9355", "min_price": 90, "exclude": ["pro", "mini"]},
+    {"q": "sony wh-1000xm5", "category": "112529", "min_price": 60, "exclude": ["pads", "earpads", "case only"]}
+  ]
+}
