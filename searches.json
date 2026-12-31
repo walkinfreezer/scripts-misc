@@ -22,7 +22,7 @@
     {
       "q": "xbox one s",
       "category": "139971",
-      "min_price": 40,
+      "min_price": 25,
       "exclude": [
         "controller only",
         "one x"
@@ -31,7 +31,7 @@
     {
       "q": "ps4",
       "category": "139971",
-      "min_price": 40,
+      "min_price": 25,
       "exclude": [
         "controller only"
       ]
@@ -48,22 +48,22 @@
     {
       "q": "laptop i5 16gb",
       "category": "177",
-      "min_price": 70
+      "min_price": 60
     },
     {
       "q": "laptop i7 16gb",
       "category": "177",
-      "min_price": 90
+      "min_price": 80
     },
     {
       "q": "laptop ryzen 5 16gb",
       "category": "177",
-      "min_price": 100
+      "min_price": 90
     },
     {
       "q": "laptop ryzen 7 16gb",
       "category": "177",
-      "min_price": 130
+      "min_price": 110
     },
     {
       "q": "pc rtx 3060",
