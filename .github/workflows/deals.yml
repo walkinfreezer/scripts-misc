@@ -2,7 +2,7 @@ name: eBay deals
 
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "3,11,19,27,35,43,51 * * * *"
   workflow_dispatch:
 
 permissions:
