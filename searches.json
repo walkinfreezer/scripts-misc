@@ -74,6 +74,26 @@
       "q": "pc rtx 3070",
       "category": "179",
       "min_price": 250
+    },
+    {
+      "q": "5tb external",
+      "min_price": 40,
+      "exclude": [
+        "enclosure",
+        "case only",
+        "cable only",
+        "ssd"
+      ]
+    },
+    {
+      "q": "5tb portable",
+      "min_price": 40,
+      "exclude": [
+        "enclosure",
+        "case only",
+        "cable only",
+        "ssd"
+      ]
     }
   ]
 }
