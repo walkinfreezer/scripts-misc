@@ -46,24 +46,24 @@
       ]
     },
     {
-      "q": "laptop i5 16gb",
+      "q": "thinkpad i5 16gb",
+      "category": "177",
+      "min_price": 50
+    },
+    {
+      "q": "thinkpad i7 16gb",
       "category": "177",
       "min_price": 60
     },
     {
-      "q": "laptop i7 16gb",
+      "q": "thinkpad ryzen 5 16gb",
+      "category": "177",
+      "min_price": 70
+    },
+    {
+      "q": "thinkpad ryzen 7 16gb",
       "category": "177",
       "min_price": 80
-    },
-    {
-      "q": "laptop ryzen 5 16gb",
-      "category": "177",
-      "min_price": 90
-    },
-    {
-      "q": "laptop ryzen 7 16gb",
-      "category": "177",
-      "min_price": 110
     },
     {
       "q": "pc rtx 3060",
